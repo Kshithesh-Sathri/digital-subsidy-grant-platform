@@ -1,4 +1,4 @@
-# Digital Subsidy & Grant Administration Platform (Group 1)
+# Digital Subsidy & Grant Administration Platform
 
 Unified full-stack government subsidy and grant administration platform connecting citizens, field verifiers, sanction authorities, and system administrators.
 
